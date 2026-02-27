@@ -1,0 +1,12 @@
+{
+    "apps" : [{
+      "name"       : "backend",
+      "cwd"     : "./backend",
+      "script"      : "npm start",
+      "wait_ready"  : true
+    },{
+      "name"    : "frontend",
+      "cwd"     : "./frontend",
+      "script"  : "serve -s build -p 3000"
+    }]
+}

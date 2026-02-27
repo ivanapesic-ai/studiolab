@@ -1,0 +1,17 @@
+{
+    "apps" : [{
+      "name"       : "backend",
+      "cwd"     : "./backend",
+      "script"      : "npm run dev",
+      "wait_ready"  : true
+    },{
+      "name"    : "frontend",
+      "cwd"     : "./frontend",
+      "script"  : "npm start"
+    },{
+      "name"    : "db",
+		  "cwd"     : "./db",
+		  "script"  : "docker-compose up",
+		  "wait_ready" : true
+	}]
+}
